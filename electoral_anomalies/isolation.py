@@ -16,8 +16,13 @@ from .features import IF_FEATURES
 
 
 def fit_isolation_forest(feat: pd.DataFrame, contamination: float = C.IF_CONTAMINATION,
-                         seed: int = C.SEED) -> pd.DataFrame:
-    X = RobustScaler().fit_transform(feat[IF_FEATURES].values)
+                         seed: int = C.SEED_MODEL, features: list[str] | None = None) -> pd.DataFrame:
+    """Ajusta y puntúa en el mismo conjunto de mesas (uso típico en auditoría).
+
+    Es no supervisado: `feat` no contiene etiquetas y el modelo no las ve.
+    """
+    cols = features or IF_FEATURES
+    X = RobustScaler().fit_transform(feat[cols].values)
     model = IsolationForest(
         n_estimators=C.IF_N_ESTIMATORS,
         contamination=contamination,

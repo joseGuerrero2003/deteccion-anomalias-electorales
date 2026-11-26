@@ -58,3 +58,22 @@ def test_generador_reproducible_y_etiquetado():
     pd.testing.assert_frame_equal(a, b)
     assert set(a["tipo_anomalia"]) == {"normal", *C.ANOMALY_TYPES}
     assert (a["anomalia"] == (a["tipo_anomalia"] != "normal")).all()
+
+
+# ---------------------------------------------------------------- métricas
+from electoral_anomalies.evaluate import binary_metrics
+
+
+def test_binary_metrics_valores_conocidos():
+    y = pd.Series([1, 1, 1, 0, 0, 0, 0, 0])
+    p = pd.Series([1, 1, 0, 1, 0, 0, 0, 0])
+    m = binary_metrics(y, p)
+    assert (m["TP"], m["FP"], m["FN"], m["TN"]) == (2, 1, 1, 4)
+    assert m["precision"] == pytest.approx(2 / 3, abs=1e-4)
+    assert m["recall"] == pytest.approx(2 / 3, abs=1e-4)
+    assert m["tasa_falsos_positivos"] == pytest.approx(0.2)
+
+
+def test_binary_metrics_sin_alertas_no_divide_por_cero():
+    m = binary_metrics(pd.Series([1, 0]), pd.Series([0, 0]))
+    assert m["precision"] == 0.0 and m["f1"] == 0.0

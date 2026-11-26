@@ -51,15 +51,21 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-# Variables que consume el Isolation Forest (comportamiento estadístico,
-# no las reglas de consistencia aritmética, que son deterministas).
-# Se evita usar valores absolutos de apoyo (share_max) para no castigar
-# a bastiones legítimos: se mide la desviación frente al municipio.
-IF_FEATURES = [
-    "participacion",    # nivel absoluto de participación
-    "z_participacion",  # participación vs. su municipio
-    "z_spread",         # desbalance del reparto de votos vs. su municipio
-    "z_max_abs",        # máxima desviación de un candidato vs. su municipio
-    "n_redondos",       # huella de cifras inventadas
-    "z_pct_nulos",      # nulos atípicos vs. su municipio
-]
+# Conjuntos de variables candidatos para el Isolation Forest. Se comparan
+# SOLO sobre el dataset de desarrollo (seleccion_modelo.py); el elegido se
+# congela en config.IF_FEATURE_SET. No incluyen las reglas aritméticas
+# (diferencia_acta), que son deterministas y pertenecen a la Técnica 1.
+ZC = [f"z_share_{c}" for c in C.CANDIDATES]
+FEATURE_SETS = {
+    # punto de partida: valores absolutos + desviaciones por candidato
+    "inicial": ["participacion", "z_participacion", "share_max", *ZC, "pct_blanco", "pct_nulos", "n_redondos"],
+    # igual pero sin el apoyo absoluto al ganador (no castigar bastiones)
+    "sin_absolutos": ["participacion", "z_participacion", *ZC, "pct_blanco", "pct_nulos", "n_redondos"],
+    # resumen contextual: desviaciones frente al municipio condensadas
+    "contextual": ["participacion", "z_participacion", "z_spread", "z_max_abs", "n_redondos", "z_pct_nulos"],
+    # versión mínima
+    "minimo": ["participacion", "z_participacion", "z_spread", "n_redondos"],
+    "minimo_nulos": ["participacion", "z_participacion", "z_spread", "n_redondos", "pct_nulos"],
+}
+
+IF_FEATURES = FEATURE_SETS[C.IF_FEATURE_SET]

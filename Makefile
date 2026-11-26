@@ -1,15 +1,21 @@
-.PHONY: install data run test all
+.PHONY: install data select run verify test all
 
-install:
+install:   ## instala dependencias
 	pip install -r requirements.txt
 
-data:
+data:      ## genera los datasets de desarrollo y evaluación
 	python -m electoral_anomalies.generate_data
 
-run:
+select:    ## selección del modelo SOLO con el dataset de desarrollo
+	python -m electoral_anomalies.seleccion_modelo
+
+run:       ## detección + evaluación + robustez + figuras
 	python -m electoral_anomalies.pipeline
 
-test:
+verify:    ## verificación independiente de las métricas publicadas
+	python verificar_resultados.py
+
+test:      ## pruebas automatizadas
 	python -m pytest -q tests
 
-all: data run test
+all: data select run verify test

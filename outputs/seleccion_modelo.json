@@ -1,0 +1,165 @@
+{
+  "dataset": "mesas_desarrollo.csv",
+  "semilla": 2026,
+  "criterio": "max F1 del Isolation Forest; desempate: menos variables",
+  "ganador": {
+    "conjunto": "minimo",
+    "contaminacion": 0.04
+  },
+  "config_congelada": {
+    "conjunto": "minimo",
+    "contaminacion": 0.04
+  },
+  "resultados": [
+    {
+      "conjunto": "minimo",
+      "n_variables": 4,
+      "contaminacion": 0.04,
+      "precision": 0.8092,
+      "recall": 0.6087,
+      "f1": 0.6948,
+      "TP": 140,
+      "FP": 33
+    },
+    {
+      "conjunto": "contextual",
+      "n_variables": 6,
+      "contaminacion": 0.05,
+      "precision": 0.7037,
+      "recall": 0.6609,
+      "f1": 0.6816,
+      "TP": 152,
+      "FP": 64
+    },
+    {
+      "conjunto": "minimo_nulos",
+      "n_variables": 5,
+      "contaminacion": 0.04,
+      "precision": 0.7919,
+      "recall": 0.5957,
+      "f1": 0.6799,
+      "TP": 137,
+      "FP": 36
+    },
+    {
+      "conjunto": "contextual",
+      "n_variables": 6,
+      "contaminacion": 0.04,
+      "precision": 0.7861,
+      "recall": 0.5913,
+      "f1": 0.6749,
+      "TP": 136,
+      "FP": 37
+    },
+    {
+      "conjunto": "minimo",
+      "n_variables": 4,
+      "contaminacion": 0.05,
+      "precision": 0.6667,
+      "recall": 0.6261,
+      "f1": 0.6457,
+      "TP": 144,
+      "FP": 72
+    },
+    {
+      "conjunto": "minimo_nulos",
+      "n_variables": 5,
+      "contaminacion": 0.05,
+      "precision": 0.6667,
+      "recall": 0.6261,
+      "f1": 0.6457,
+      "TP": 144,
+      "FP": 72
+    },
+    {
+      "conjunto": "contextual",
+      "n_variables": 6,
+      "contaminacion": 0.06,
+      "precision": 0.6,
+      "recall": 0.6783,
+      "f1": 0.6367,
+      "TP": 156,
+      "FP": 104
+    },
+    {
+      "conjunto": "minimo",
+      "n_variables": 4,
+      "contaminacion": 0.06,
+      "precision": 0.5731,
+      "recall": 0.6478,
+      "f1": 0.6082,
+      "TP": 149,
+      "FP": 111
+    },
+    {
+      "conjunto": "sin_absolutos",
+      "n_variables": 9,
+      "contaminacion": 0.05,
+      "precision": 0.6157,
+      "recall": 0.5783,
+      "f1": 0.5964,
+      "TP": 133,
+      "FP": 83
+    },
+    {
+      "conjunto": "minimo_nulos",
+      "n_variables": 5,
+      "contaminacion": 0.06,
+      "precision": 0.5577,
+      "recall": 0.6304,
+      "f1": 0.5918,
+      "TP": 145,
+      "FP": 115
+    },
+    {
+      "conjunto": "sin_absolutos",
+      "n_variables": 9,
+      "contaminacion": 0.06,
+      "precision": 0.55,
+      "recall": 0.6217,
+      "f1": 0.5837,
+      "TP": 143,
+      "FP": 117
+    },
+    {
+      "conjunto": "sin_absolutos",
+      "n_variables": 9,
+      "contaminacion": 0.04,
+      "precision": 0.6763,
+      "recall": 0.5087,
+      "f1": 0.5806,
+      "TP": 117,
+      "FP": 56
+    },
+    {
+      "conjunto": "inicial",
+      "n_variables": 10,
+      "contaminacion": 0.04,
+      "precision": 0.6416,
+      "recall": 0.4826,
+      "f1": 0.5509,
+      "TP": 111,
+      "FP": 62
+    },
+    {
+      "conjunto": "inicial",
+      "n_variables": 10,
+      "contaminacion": 0.06,
+      "precision": 0.5077,
+      "recall": 0.5739,
+      "f1": 0.5388,
+      "TP": 132,
+      "FP": 128
+    },
+    {
+      "conjunto": "inicial",
+      "n_variables": 10,
+      "contaminacion": 0.05,
+      "precision": 0.5556,
+      "recall": 0.5217,
+      "f1": 0.5381,
+      "TP": 120,
+      "FP": 96
+    }
+  ]
+}

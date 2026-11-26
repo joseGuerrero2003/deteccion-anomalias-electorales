@@ -7,6 +7,7 @@ from scipy import stats
 from sklearn.metrics import average_precision_score, roc_auc_score
 
 from . import config as C
+from .generate_data import BASTIONES
 
 DETECTORS = {
     "alerta_reglas": "Técnica 1: Reglas",
@@ -45,7 +46,7 @@ def evaluate(res: pd.DataFrame) -> dict:
         "average_precision": round(float(average_precision_score(y, res["puntaje_if"])), 4),
     }
     # falsos positivos en bastiones legítimos (mesas normales con apoyo local muy alto)
-    bast = res[res["municipio"].isin(["Ceibal", "Cumbre Azul"]) & (res["anomalia"] == 0)]
+    bast = res[res["municipio"].isin(BASTIONES) & (res["anomalia"] == 0)]
     out["bastiones_legitimos"] = {
         "mesas": int(len(bast)),
         "falsos_positivos_reglas": int(bast["alerta_reglas"].sum()),

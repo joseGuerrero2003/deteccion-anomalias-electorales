@@ -131,7 +131,7 @@ def fig4_puntaje_if(res: pd.DataFrame, umbral: float) -> str:
     ax.hist(res.loc[res.anomalia == 1, "puntaje_if"], bins=bins, color=SERIES[0],
             edgecolor="white", linewidth=1, label="Mesas con anomalía")
     ax.axvline(umbral, color=TEXT, linestyle="--", linewidth=1)
-    ax.text(umbral + 0.004, 0.62, "Umbral de alerta\n(5% más atípico)", fontsize=8.5,
+    ax.text(umbral + 0.004, 0.62, f"Umbral de alerta\n({C.IF_CONTAMINATION:.0%} más atípico)", fontsize=8.5,
             transform=ax.get_xaxis_transform())
     ax.set_yscale("log")
     ax.set_xlabel("Puntaje de anomalía Isolation Forest (mayor = más atípico)")

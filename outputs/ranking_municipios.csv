@@ -1,53 +1,53 @@
 departamento,municipio,mesas,alertas,prioridad_alta,anomalias_reales,tasa_alertas,p_valor_binomial,significativo
-Serranía,Neblina,72,25,24,31,0.3472,3.375e-13,True
-Selva Norte,Aguas Negras,71,23,21,27,0.3239,1.518e-11,True
-Llanura Sur,Esteros,68,20,20,23,0.2941,2.154e-09,True
-Frontera,Garita,78,14,13,22,0.1795,0.0002319,True
-Selva Norte,Bejucal,54,5,3,2,0.0926,0.2285,False
-Selva Norte,Ceibal,65,6,0,0,0.0923,0.2005,False
-Altamar,Salinas Viejas,56,5,2,3,0.0893,0.2513,False
-Serranía,Riscos,80,7,3,3,0.0875,0.2111,False
-Ríos Unidos,Confluencia,69,6,5,5,0.087,0.2399,False
-Meseta,Molinos,59,5,2,3,0.0847,0.2866,False
-Altamar,Puerto Brisa,84,7,5,7,0.0833,0.2472,False
-Ríos Unidos,Isla Verde,36,3,1,1,0.0833,0.3742,False
-Ríos Unidos,Remanso,82,6,5,5,0.0732,0.3789,False
-Serranía,Cumbre Azul,58,4,0,0,0.069,0.4705,False
-Altamar,Marejada,74,5,1,1,0.0676,0.4683,False
-Capital,Valdoria Sur,208,14,9,11,0.0673,0.383,False
-Ríos Unidos,Puente Alto,50,3,2,4,0.06,0.591,False
-Serranía,Piedra Larga,76,4,2,2,0.0526,0.6838,False
-Capital,Valdoria Centro,267,14,8,11,0.0524,0.7485,False
-Frontera,Linderos,77,4,3,3,0.0519,0.6937,False
-Meseta,Viento Seco,77,4,2,3,0.0519,0.6937,False
-Serranía,Pico Frío,77,4,4,4,0.0519,0.6937,False
-Llanura Sur,Palmar,80,4,0,5,0.05,0.722,False
-Serranía,Monteoscuro,43,2,1,1,0.0465,0.7436,False
-Capital,Valdoria Oriente,217,10,9,11,0.0461,0.8525,False
-Ríos Unidos,Barca Vieja,87,4,3,4,0.046,0.7804,False
-Meseta,Las Eras,68,3,1,3,0.0441,0.7885,False
-Capital,Valdoria Norte,195,8,5,7,0.041,0.9095,False
-Altamar,Faro Alto,49,2,1,2,0.0408,0.8058,False
-Serranía,Altoplano,100,4,1,2,0.04,0.8625,False
-Meseta,Paramillo,52,2,1,1,0.0385,0.8315,False
-Llanura Sur,Horizonte,86,3,3,3,0.0349,0.8996,False
-Capital,Valdoria Occidente,246,8,6,7,0.0325,0.9837,False
-Selva Norte,Manglar Alto,98,3,1,0,0.0306,0.9409,False
-Meseta,Rastrojo,70,2,2,2,0.0286,0.9308,False
-Altamar,Arrecife,75,2,1,1,0.0267,0.9464,False
-Frontera,Paso Real,77,2,1,2,0.026,0.9517,False
-Llanura Sur,Garzal,81,2,1,1,0.0247,0.9607,False
-Serranía,Valle Hondo,81,2,1,1,0.0247,0.9607,False
-Ríos Unidos,Ribera,42,1,0,0,0.0238,0.9277,False
-Selva Norte,Tucán,87,2,1,1,0.023,0.9713,False
-Llanura Sur,Sabanilla,50,1,0,0,0.02,0.9562,False
-Ríos Unidos,Dos Aguas,54,1,1,1,0.0185,0.9659,False
-Frontera,Aduana,55,1,1,0,0.0182,0.9679,False
-Llanura Sur,Río Lento,58,1,0,2,0.0172,0.9734,False
-Llanura Sur,Pastizal,63,1,1,0,0.0159,0.9806,False
-Meseta,Trigal,77,1,0,1,0.013,0.9919,False
-Frontera,Mojón,79,1,0,1,0.0127,0.9929,False
-Selva Norte,Orquídea,99,1,0,0,0.0101,0.998,False
-Altamar,Bahía Clara,40,0,0,0,0,1,False
-Altamar,Coralia,39,0,0,0,0,1,False
-Meseta,Cebadal,35,0,0,0,0,1,False
+Frontera,Garita,81,23,23,30,0.284,1.166e-11,True
+Selva Norte,Aguas Negras,89,25,24,31,0.2809,1.98e-12,True
+Serranía,Neblina,77,20,19,26,0.2597,1.421e-09,True
+Llanura Sur,Esteros,41,9,9,12,0.2195,0.0001958,True
+Selva Norte,Tucán,36,3,1,1,0.0833,0.282,False
+Frontera,Mojón,39,3,3,3,0.0769,0.3248,False
+Llanura Sur,Pastizal,52,4,4,4,0.0769,0.2782,False
+Serranía,Monteoscuro,45,3,2,3,0.0667,0.4098,False
+Meseta,Rastrojo,78,5,5,5,0.0641,0.3733,False
+Ríos Unidos,Confluencia,89,5,4,5,0.0562,0.4852,False
+Meseta,Cebadal,36,2,0,1,0.0556,0.5588,False
+Serranía,Valle Hondo,73,4,1,3,0.0548,0.5211,False
+Llanura Sur,Palmar,38,2,2,2,0.0526,0.5884,False
+Meseta,Paramillo,77,4,2,3,0.0519,0.5636,False
+Altamar,Salinas Viejas,40,2,2,2,0.05,0.6165,False
+Ríos Unidos,Barca Vieja,81,4,4,4,0.0494,0.6039,False
+Altamar,Bahía Clara,41,2,2,3,0.0488,0.63,False
+Serranía,Piedra Larga,103,5,5,7,0.0485,0.6155,False
+Llanura Sur,Garzal,91,4,4,6,0.044,0.6941,False
+Ríos Unidos,Ribera,46,2,1,2,0.0435,0.6919,False
+Serranía,Riscos,46,2,1,2,0.0435,0.6919,False
+Capital,Valdoria Occidente,282,12,8,11,0.0426,0.7869,False
+Llanura Sur,Río Lento,47,2,2,2,0.0426,0.7032,False
+Altamar,Coralia,96,4,3,3,0.0417,0.7333,False
+Meseta,Trigal,48,2,1,3,0.0417,0.7142,False
+Meseta,Molinos,73,3,2,3,0.0411,0.7312,False
+Frontera,Linderos,78,3,2,3,0.0385,0.7712,False
+Altamar,Puerto Brisa,53,2,1,2,0.0377,0.764,False
+Selva Norte,Bejucal,80,3,1,2,0.0375,0.7858,False
+Capital,Valdoria Norte,323,11,6,9,0.0341,0.9457,False
+Capital,Valdoria Centro,182,6,6,8,0.033,0.9103,False
+Llanura Sur,Sabanilla,32,1,1,1,0.0312,0.8154,False
+Serranía,Pico Frío,34,1,0,0,0.0294,0.8339,False
+Llanura Sur,Horizonte,69,2,2,2,0.029,0.8759,False
+Selva Norte,Orquídea,71,2,1,1,0.0282,0.8858,False
+Ríos Unidos,Dos Aguas,37,1,1,1,0.027,0.8582,False
+Ríos Unidos,Puente Alto,79,2,2,2,0.0253,0.9184,False
+Capital,Valdoria Sur,200,5,5,7,0.025,0.9782,False
+Frontera,Paso Real,80,2,2,2,0.025,0.9218,False
+Serranía,Cumbre Azul,85,2,0,0,0.0235,0.9369,False
+Capital,Valdoria Oriente,220,5,5,7,0.0227,0.9893,False
+Frontera,Aduana,47,1,1,1,0.0213,0.9164,False
+Meseta,Las Eras,65,1,1,1,0.0154,0.9677,False
+Ríos Unidos,Remanso,66,1,0,2,0.0152,0.9693,False
+Selva Norte,Manglar Alto,76,1,1,1,0.0132,0.9819,False
+Altamar,Arrecife,66,0,0,0,0,1,False
+Altamar,Faro Alto,49,0,0,0,0,1,False
+Altamar,Marejada,34,0,0,0,0,1,False
+Meseta,Viento Seco,38,0,0,0,0,1,False
+Ríos Unidos,Isla Verde,46,0,0,0,0,1,False
+Selva Norte,Ceibal,43,0,0,0,0,1,False
+Serranía,Altoplano,47,0,0,1,0,1,False

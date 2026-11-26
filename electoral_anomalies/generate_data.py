@@ -115,9 +115,8 @@ def _pick(df: pd.DataFrame, n: int, rng: np.random.Generator, taken: set) -> lis
     return chosen
 
 
-def _favored(df_row: pd.Series) -> str:
-    """En los fraudes simulados se favorece mayoritariamente a 'Aurora'."""
-    return "cand_aurora"
+# En todos los fraudes simulados se favorece a la candidata ficticia "Aurora".
+FAVORED = "cand_aurora"
 
 
 def _inject(df: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
@@ -126,14 +125,14 @@ def _inject(df: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
 
     for idx in _pick(df, ANOMALY_COUNTS["sobrevotacion"], rng, taken):
         extra = int(df.at[idx, "inscritos"] * rng.uniform(1.03, 1.25)) - df.at[idx, "total_votos"]
-        df.at[idx, _favored(df.loc[idx])] += max(extra, 5)
+        df.at[idx, FAVORED] += max(extra, 5)
         df.at[idx, "total_votos"] = df.loc[idx, C.COUNT_COLS].sum()
         df.at[idx, "tipo_anomalia"] = "sobrevotacion"
 
     for idx in _pick(df, ANOMALY_COUNTS["relleno_urnas"], rng, taken):
         target = int(df.at[idx, "inscritos"] * rng.uniform(0.91, 0.99))
         extra = max(target - df.at[idx, "total_votos"], 10)
-        df.at[idx, _favored(df.loc[idx])] += extra
+        df.at[idx, FAVORED] += extra
         df.at[idx, "total_votos"] = df.loc[idx, C.COUNT_COLS].sum()
         df.at[idx, "tipo_anomalia"] = "relleno_urnas"
 
@@ -171,13 +170,19 @@ def generate(seed: int = C.SEED) -> pd.DataFrame:
     return df
 
 
-def main() -> None:
+def write_datasets() -> None:
+    """Genera el dataset de desarrollo y el de evaluación (semillas distintas)."""
     C.DATA_DIR.mkdir(parents=True, exist_ok=True)
-    df = generate()
-    df.to_csv(C.DATASET_PATH, index=False)
-    print(f"Dataset generado: {C.DATASET_PATH} ({len(df)} mesas, "
-          f"{df['anomalia'].sum()} anómalas = {df['anomalia'].mean():.1%})")
-    print(df["tipo_anomalia"].value_counts().to_string())
+    for name, seed, path in [("desarrollo", C.SEED_DEV, C.DEV_PATH),
+                             ("evaluación", C.SEED_TEST, C.TEST_PATH)]:
+        df = generate(seed)
+        df.to_csv(path, index=False)
+        print(f"Dataset de {name} (semilla {seed}): {path.name} - {len(df)} mesas, "
+              f"{df['anomalia'].sum()} anómalas ({df['anomalia'].mean():.1%})")
+
+
+def main() -> None:
+    write_datasets()
 
 
 if __name__ == "__main__":
