@@ -1,0 +1,263 @@
+mesa_id,departamento,municipio,puesto,mesa,inscritos,total_votos,participacion,share_cand_aurora,reglas_activadas,puntaje_reglas,puntaje_if,alerta_reglas,alerta_if,prioridad,etiqueta_real_simulada
+M03775,Ríos Unidos,Remanso,REM-P03,8,240,268,1.1167,0.7164,R1_sobrevotacion,3,0.7665,1,1,ALTA,sobrevotacion
+M00680,Serranía,Riscos,RIS-P02,8,259,300,1.1583,0.6833,R1_sobrevotacion,3,0.7636,1,1,ALTA,sobrevotacion
+M02529,Capital,Valdoria Sur,VAL-P07,11,348,413,1.1868,0.6489,R1_sobrevotacion,3,0.7606,1,1,ALTA,sobrevotacion
+M02503,Capital,Valdoria Sur,VAL-P05,11,271,294,1.0849,0.6429,R1_sobrevotacion,3,0.7459,1,1,ALTA,sobrevotacion
+M01976,Capital,Valdoria Centro,VAL-P01,12,190,236,1.2421,0.7288,R1_sobrevotacion,3,0.7425,1,1,ALTA,sobrevotacion
+M03089,Capital,Valdoria Occidente,VAL-P17,4,257,279,1.0856,0.6953,R1_sobrevotacion,3,0.7307,1,1,ALTA,sobrevotacion
+M03840,Ríos Unidos,Puente Alto,PUE-P03,1,237,279,1.1772,0.6918,R1_sobrevotacion,3,0.7265,1,1,ALTA,sobrevotacion
+M02393,Capital,Valdoria Norte,VAL-P11,4,288,337,1.1701,0.638,R1_sobrevotacion,3,0.7235,1,1,ALTA,sobrevotacion
+M01632,Selva Norte,Aguas Negras,AGU-P03,4,323,378,1.1703,0.6905,R1_sobrevotacion,3,0.7219,1,1,ALTA,sobrevotacion
+M02258,Capital,Valdoria Norte,VAL-P02,12,233,255,1.0944,0.6745,R1_sobrevotacion,3,0.721,1,1,ALTA,sobrevotacion
+M02115,Capital,Valdoria Centro,VAL-P10,1,254,285,1.122,0.6421,R1_sobrevotacion,3,0.7175,1,1,ALTA,sobrevotacion
+M02645,Capital,Valdoria Oriente,VAL-P01,11,305,346,1.1344,0.6185,R1_sobrevotacion,3,0.7166,1,1,ALTA,sobrevotacion
+M04294,Frontera,Garita,GAR-P07,4,289,309,1.0692,0.7476,R1_sobrevotacion,3,0.7124,1,1,ALTA,sobrevotacion
+M01263,Llanura Sur,Horizonte,HOR-P01,7,240,247,1.0292,0.6559,R1_sobrevotacion,3,0.712,1,1,ALTA,sobrevotacion
+M02667,Capital,Valdoria Oriente,VAL-P02,14,220,242,1.1,0.6281,R1_sobrevotacion,3,0.7082,1,1,ALTA,sobrevotacion
+M01639,Selva Norte,Aguas Negras,AGU-P03,11,278,340,1.223,0.6118,R1_sobrevotacion,3,0.7077,1,1,ALTA,sobrevotacion
+M00491,Serranía,Piedra Larga,PIE-P02,7,212,225,1.0613,0.6089,R1_sobrevotacion,3,0.7067,1,1,ALTA,sobrevotacion
+M00660,Serranía,Neblina,NEB-P09,3,261,321,1.2299,0.6542,R1_sobrevotacion,3,0.7012,1,1,ALTA,sobrevotacion
+M01394,Llanura Sur,Esteros,EST-P06,3,189,227,1.2011,0.6784,R1_sobrevotacion,3,0.6955,1,1,ALTA,sobrevotacion
+M00061,Altamar,Puerto Brisa,PUE-P06,11,203,218,1.0739,0.6147,R1_sobrevotacion,3,0.6869,1,1,ALTA,sobrevotacion
+M00008,Altamar,Puerto Brisa,PUE-P02,2,310,339,1.0935,0.6047,R1_sobrevotacion,3,0.6829,1,1,ALTA,sobrevotacion
+M01660,Selva Norte,Aguas Negras,AGU-P05,7,310,354,1.1419,0.5904,R1_sobrevotacion,3,0.6826,1,1,ALTA,sobrevotacion
+M01405,Llanura Sur,Esteros,EST-P07,7,243,256,1.0535,0.6523,R1_sobrevotacion,3,0.6823,1,1,ALTA,sobrevotacion
+M00616,Serranía,Neblina,NEB-P04,2,350,411,1.1743,0.5888,R1_sobrevotacion,3,0.675,1,1,ALTA,sobrevotacion
+M00596,Serranía,Neblina,NEB-P01,2,270,301,1.1148,0.5515,R1_sobrevotacion,3,0.6635,1,1,ALTA,sobrevotacion
+M01395,Llanura Sur,Esteros,EST-P06,4,211,237,1.1232,0.6371,R1_sobrevotacion,3,0.663,1,1,ALTA,sobrevotacion
+M01650,Selva Norte,Aguas Negras,AGU-P04,9,202,225,1.1139,0.5422,R1_sobrevotacion,3,0.6622,1,1,ALTA,sobrevotacion
+M01646,Selva Norte,Aguas Negras,AGU-P04,5,293,303,1.0341,0.5974,R1_sobrevotacion,3,0.6601,1,1,ALTA,sobrevotacion
+M01404,Llanura Sur,Esteros,EST-P07,6,279,305,1.0932,0.6393,R1_sobrevotacion,3,0.6561,1,1,ALTA,sobrevotacion
+M01385,Llanura Sur,Esteros,EST-P05,6,275,289,1.0509,0.6021,R1_sobrevotacion,3,0.6357,1,1,ALTA,sobrevotacion
+M00738,Serranía,Riscos,RIS-P09,4,218,68,0.3119,0.21,R2_acta_inconsistente,3,0.5679,1,1,ALTA,acta_inconsistente
+M04283,Frontera,Garita,GAR-P05,10,208,115,0.5529,0.3191,R2_acta_inconsistente,3,0.5632,1,1,ALTA,acta_inconsistente
+M02609,Capital,Valdoria Sur,VAL-P12,2,182,151,0.8297,0.2895,R2_acta_inconsistente,3,0.5568,1,1,ALTA,acta_inconsistente
+M02905,Capital,Valdoria Occidente,VAL-P04,9,216,162,0.75,0.3008,R2_acta_inconsistente,3,0.5239,1,0,ALTA,acta_inconsistente
+M01377,Llanura Sur,Esteros,EST-P04,11,277,198,0.7148,0.371,R2_acta_inconsistente,3,0.5109,1,0,ALTA,acta_inconsistente
+M03004,Capital,Valdoria Occidente,VAL-P12,6,188,75,0.3989,0.26,R2_acta_inconsistente,3,0.5028,1,0,ALTA,acta_inconsistente
+M00648,Serranía,Neblina,NEB-P07,8,302,128,0.4238,0.216,R2_acta_inconsistente,3,0.4701,1,0,ALTA,acta_inconsistente
+M01615,Selva Norte,Aguas Negras,AGU-P02,1,338,247,0.7308,0.2817,R2_acta_inconsistente,3,0.4657,1,0,ALTA,acta_inconsistente
+M02427,Capital,Valdoria Sur,VAL-P01,1,230,125,0.5435,0.2878,R2_acta_inconsistente,3,0.4627,1,0,ALTA,acta_inconsistente
+M01667,Selva Norte,Aguas Negras,AGU-P06,6,244,180,0.7377,0.2847,R2_acta_inconsistente,3,0.462,1,0,ALTA,acta_inconsistente
+M04261,Frontera,Garita,GAR-P03,7,313,145,0.4633,0.3911,R2_acta_inconsistente,3,0.4537,1,0,ALTA,acta_inconsistente
+M02687,Capital,Valdoria Oriente,VAL-P04,2,323,146,0.452,0.3442,R2_acta_inconsistente,3,0.4498,1,0,ALTA,acta_inconsistente
+M01330,Llanura Sur,Horizonte,HOR-P09,2,214,107,0.5,0.3488,R2_acta_inconsistente,3,0.4481,1,0,ALTA,acta_inconsistente
+M03731,Ríos Unidos,Barca Vieja,BAR-P08,9,256,187,0.7305,0.3831,R2_acta_inconsistente,3,0.4479,1,0,ALTA,acta_inconsistente
+M01566,Selva Norte,Bejucal,BEJ-P01,11,235,163,0.6936,0.2292,R2_acta_inconsistente,3,0.442,1,0,ALTA,acta_inconsistente
+M01350,Llanura Sur,Esteros,EST-P02,2,323,230,0.7121,0.4126,R2_acta_inconsistente,3,0.4383,1,0,ALTA,acta_inconsistente
+M03020,Capital,Valdoria Occidente,VAL-P13,2,318,149,0.4686,0.3967,R2_acta_inconsistente,3,0.4366,1,0,ALTA,acta_inconsistente
+M04260,Frontera,Garita,GAR-P03,6,215,97,0.4512,0.4198,R2_acta_inconsistente,3,0.4352,1,0,ALTA,acta_inconsistente
+M02726,Capital,Valdoria Oriente,VAL-P07,1,249,158,0.6345,0.4538,R2_acta_inconsistente,3,0.4326,1,0,ALTA,acta_inconsistente
+M00659,Serranía,Neblina,NEB-P09,2,188,89,0.4734,0.2314,R2_acta_inconsistente,3,0.4302,1,0,ALTA,acta_inconsistente
+M01348,Llanura Sur,Esteros,EST-P01,6,264,135,0.5114,0.4379,R2_acta_inconsistente,3,0.4301,1,0,ALTA,acta_inconsistente
+M03374,Meseta,Viento Seco,VIE-P05,7,288,192,0.6667,0.2256,R2_acta_inconsistente,3,0.4249,1,0,ALTA,acta_inconsistente
+M00665,Serranía,Neblina,NEB-P09,8,225,157,0.6978,0.2857,R2_acta_inconsistente,3,0.4232,1,0,ALTA,acta_inconsistente
+M03354,Meseta,Viento Seco,VIE-P03,5,228,162,0.7105,0.197,R2_acta_inconsistente,3,0.4137,1,0,ALTA,acta_inconsistente
+M02474,Capital,Valdoria Sur,VAL-P03,11,343,185,0.5394,0.3271,R2_acta_inconsistente,3,0.4091,1,0,ALTA,acta_inconsistente
+M02198,Capital,Valdoria Centro,VAL-P14,11,327,207,0.633,0.2857,R2_acta_inconsistente,3,0.4065,1,0,ALTA,acta_inconsistente
+M00083,Altamar,Puerto Brisa,PUE-P09,6,242,129,0.5331,0.2953,R2_acta_inconsistente,3,0.4003,1,0,ALTA,acta_inconsistente
+M00632,Serranía,Neblina,NEB-P06,4,238,153,0.6429,0.3615,R2_acta_inconsistente,3,0.3988,1,0,ALTA,acta_inconsistente
+M01648,Selva Norte,Aguas Negras,AGU-P04,7,289,196,0.6782,0.2295,R2_acta_inconsistente,3,0.3831,1,0,ALTA,acta_inconsistente
+M02699,Capital,Valdoria Oriente,VAL-P05,4,203,128,0.6305,0.2404,R2_acta_inconsistente,3,0.3802,1,0,ALTA,acta_inconsistente
+M04281,Frontera,Garita,GAR-P05,8,210,111,0.5286,0.432,R2_acta_inconsistente,3,0.3796,1,0,ALTA,acta_inconsistente
+M03700,Ríos Unidos,Barca Vieja,BAR-P05,9,251,163,0.6494,0.2932,R2_acta_inconsistente,3,0.3795,1,0,ALTA,acta_inconsistente
+M03228,Meseta,Molinos,MOL-P07,4,321,185,0.5763,0.2988,R2_acta_inconsistente,3,0.3767,1,0,ALTA,acta_inconsistente
+M01343,Llanura Sur,Esteros,EST-P01,1,220,120,0.5455,0.35,R2_acta_inconsistente,3,0.3749,1,0,ALTA,acta_inconsistente
+M00476,Serranía,Piedra Larga,PIE-P01,1,192,113,0.5885,0.3556,R2_acta_inconsistente,3,0.3744,1,0,ALTA,acta_inconsistente
+M04159,Frontera,Linderos,LIN-P09,6,273,147,0.5385,0.3354,R2_acta_inconsistente,3,0.3714,1,0,ALTA,acta_inconsistente
+M00634,Serranía,Neblina,NEB-P06,6,329,191,0.5805,0.2143,R2_acta_inconsistente,3,0.3687,1,0,ALTA,acta_inconsistente
+M00024,Altamar,Puerto Brisa,PUE-P03,6,303,191,0.6304,0.361,R2_acta_inconsistente,3,0.363,1,0,ALTA,acta_inconsistente
+M00917,Serranía,Pico Frío,PIC-P07,6,264,161,0.6098,0.2138,R2_acta_inconsistente,3,0.3621,1,0,ALTA,acta_inconsistente
+M01636,Selva Norte,Aguas Negras,AGU-P03,8,275,163,0.5927,0.2313,R2_acta_inconsistente,3,0.3598,1,0,ALTA,acta_inconsistente
+M00851,Serranía,Pico Frío,PIC-P01,5,192,187,0.974,0.5936,R3_participacion_alta,2,0.7444,1,1,ALTA,relleno_urnas
+M03800,Ríos Unidos,Remanso,REM-P06,1,204,196,0.9608,0.7041,R3_participacion_alta,2,0.7386,1,1,ALTA,relleno_urnas
+M04134,Frontera,Linderos,LIN-P06,7,281,262,0.9324,0.6985,R3_participacion_alta,2,0.7374,1,1,ALTA,relleno_urnas
+M03463,Meseta,Rastrojo,RAS-P05,11,196,191,0.9745,0.6649,R3_participacion_alta,2,0.7312,1,1,ALTA,relleno_urnas
+M04119,Frontera,Linderos,LIN-P05,1,241,233,0.9668,0.6652,R3_participacion_alta,2,0.7291,1,1,ALTA,relleno_urnas
+M03498,Meseta,Paramillo,PAR-P02,1,222,208,0.9369,0.6875,R3_participacion_alta,2,0.7271,1,1,ALTA,relleno_urnas
+M02676,Capital,Valdoria Oriente,VAL-P03,7,198,182,0.9192,0.6593,R3_participacion_alta,2,0.7196,1,1,ALTA,relleno_urnas
+M00681,Serranía,Riscos,RIS-P02,9,272,266,0.9779,0.5451,R3_participacion_alta,2,0.7166,1,1,ALTA,relleno_urnas
+M03222,Meseta,Molinos,MOL-P06,5,292,277,0.9486,0.5957,R3_participacion_alta,2,0.7115,1,1,ALTA,relleno_urnas
+M01630,Selva Norte,Aguas Negras,AGU-P03,2,199,196,0.9849,0.699,R3_participacion_alta,2,0.7066,1,1,ALTA,relleno_urnas
+M02397,Capital,Valdoria Norte,VAL-P11,8,310,287,0.9258,0.6829,R3_participacion_alta,2,0.706,1,1,ALTA,relleno_urnas
+M00220,Altamar,Arrecife,ARR-P04,3,293,278,0.9488,0.5971,R3_participacion_alta,2,0.7027,1,1,ALTA,relleno_urnas
+M01242,Llanura Sur,Garzal,GAR-P07,5,190,184,0.9684,0.7065,R3_participacion_alta,2,0.7023,1,1,ALTA,relleno_urnas
+M03773,Ríos Unidos,Remanso,REM-P03,6,340,334,0.9824,0.5419,R3_participacion_alta,2,0.6941,1,1,ALTA,relleno_urnas
+M02734,Capital,Valdoria Oriente,VAL-P07,9,204,197,0.9657,0.6294,R3_participacion_alta,2,0.6875,1,1,ALTA,relleno_urnas
+M04315,Frontera,Garita,GAR-P09,2,287,272,0.9477,0.7169,R3_participacion_alta,2,0.686,1,1,ALTA,relleno_urnas
+M02665,Capital,Valdoria Oriente,VAL-P02,12,306,290,0.9477,0.6069,R3_participacion_alta,2,0.6834,1,1,ALTA,relleno_urnas
+M03658,Ríos Unidos,Dos Aguas,DOS-P05,10,327,298,0.9113,0.6477,R3_participacion_alta,2,0.682,1,1,ALTA,relleno_urnas
+M02440,Capital,Valdoria Sur,VAL-P01,14,296,282,0.9527,0.5319,R3_participacion_alta,2,0.6808,1,1,ALTA,relleno_urnas
+M03290,Meseta,Las Eras,LAS-P06,3,304,294,0.9671,0.5918,R3_participacion_alta,2,0.6802,1,1,ALTA,relleno_urnas
+M04279,Frontera,Garita,GAR-P05,6,321,307,0.9564,0.6352,R3_participacion_alta,2,0.6787,1,1,ALTA,relleno_urnas
+M03559,Ríos Unidos,Confluencia,CON-P04,2,232,227,0.9784,0.6564,R3_participacion_alta,2,0.6728,1,1,ALTA,relleno_urnas
+M03597,Ríos Unidos,Confluencia,CON-P08,1,293,288,0.9829,0.6562,R3_participacion_alta,2,0.6699,1,1,ALTA,relleno_urnas
+M00170,Altamar,Salinas Viejas,SAL-P05,2,244,226,0.9262,0.6504,R3_participacion_alta,2,0.6697,1,1,ALTA,relleno_urnas
+M01389,Llanura Sur,Esteros,EST-P05,10,286,280,0.979,0.6893,R3_participacion_alta,2,0.6674,1,1,ALTA,relleno_urnas
+M03760,Ríos Unidos,Remanso,REM-P02,2,181,170,0.9392,0.5,R3_participacion_alta,2,0.6648,1,1,ALTA,relleno_urnas
+M02568,Capital,Valdoria Sur,VAL-P09,18,227,222,0.978,0.5135,R3_participacion_alta,2,0.6639,1,1,ALTA,relleno_urnas
+M01659,Selva Norte,Aguas Negras,AGU-P05,6,250,243,0.972,0.6255,R3_participacion_alta,2,0.6604,1,1,ALTA,relleno_urnas
+M04249,Frontera,Garita,GAR-P02,1,259,251,0.9691,0.6255,R3_participacion_alta,2,0.659,1,1,ALTA,relleno_urnas
+M03710,Ríos Unidos,Barca Vieja,BAR-P06,7,243,117,0.4815,0.3419,R5_cifras_redondas,2,0.6566,1,1,ALTA,cifras_fabricadas
+M01376,Llanura Sur,Esteros,EST-P04,10,240,154,0.6417,0.3247,R5_cifras_redondas,2,0.654,1,1,ALTA,cifras_fabricadas
+M00606,Serranía,Neblina,NEB-P02,7,306,296,0.9673,0.6419,R3_participacion_alta,2,0.6527,1,1,ALTA,relleno_urnas
+M02085,Capital,Valdoria Centro,VAL-P08,4,277,256,0.9242,0.6055,R3_participacion_alta,2,0.6511,1,1,ALTA,relleno_urnas
+M00666,Serranía,Neblina,NEB-P09,9,310,152,0.4903,0.2632,R5_cifras_redondas,2,0.6484,1,1,ALTA,cifras_fabricadas
+M04293,Frontera,Garita,GAR-P07,3,191,126,0.6597,0.3968,R5_cifras_redondas,2,0.6437,1,1,ALTA,cifras_fabricadas
+M03954,Ríos Unidos,Isla Verde,ISL-P04,4,201,193,0.9602,0.5907,R3_participacion_alta,2,0.6435,1,1,ALTA,relleno_urnas
+M04258,Frontera,Garita,GAR-P03,4,225,212,0.9422,0.6226,R3_participacion_alta,2,0.6422,1,1,ALTA,relleno_urnas
+M01680,Selva Norte,Aguas Negras,AGU-P07,9,228,223,0.9781,0.5516,R3_participacion_alta,2,0.6389,1,1,ALTA,relleno_urnas
+M01642,Selva Norte,Aguas Negras,AGU-P04,1,184,177,0.962,0.5537,R3_participacion_alta,2,0.6355,1,1,ALTA,relleno_urnas
+M01624,Selva Norte,Aguas Negras,AGU-P02,10,194,83,0.4278,0.241,R5_cifras_redondas,2,0.6352,1,1,ALTA,cifras_fabricadas
+M02517,Capital,Valdoria Sur,VAL-P06,12,217,142,0.6544,0.2817,R5_cifras_redondas,2,0.6351,1,1,ALTA,cifras_fabricadas
+M02602,Capital,Valdoria Sur,VAL-P11,13,335,158,0.4716,0.3165,R5_cifras_redondas,2,0.6351,1,1,ALTA,cifras_fabricadas
+M01637,Selva Norte,Aguas Negras,AGU-P03,9,255,250,0.9804,0.576,R3_participacion_alta,2,0.6346,1,1,ALTA,relleno_urnas
+M01616,Selva Norte,Aguas Negras,AGU-P02,2,264,192,0.7273,0.3125,R5_cifras_redondas,2,0.6317,1,1,ALTA,cifras_fabricadas
+M01663,Selva Norte,Aguas Negras,AGU-P06,2,189,183,0.9683,0.5628,R3_participacion_alta,2,0.6311,1,1,ALTA,relleno_urnas
+M01359,Llanura Sur,Esteros,EST-P03,2,232,220,0.9483,0.5955,R3_participacion_alta,2,0.6305,1,1,ALTA,relleno_urnas
+M00638,Serranía,Neblina,NEB-P06,10,336,330,0.9821,0.5727,R3_participacion_alta,2,0.6303,1,1,ALTA,relleno_urnas
+M02915,Capital,Valdoria Occidente,VAL-P05,6,317,300,0.9464,0.5467,R3_participacion_alta,2,0.6297,1,1,ALTA,relleno_urnas
+M02292,Capital,Valdoria Norte,VAL-P05,3,276,255,0.9239,0.5137,R3_participacion_alta,2,0.6266,1,1,ALTA,relleno_urnas
+M00039,Altamar,Puerto Brisa,PUE-P04,13,278,256,0.9209,0.5195,R3_participacion_alta,2,0.6266,1,1,ALTA,relleno_urnas
+M03583,Ríos Unidos,Confluencia,CON-P05,14,214,205,0.9579,0.5707,R3_participacion_alta,2,0.6262,1,1,ALTA,relleno_urnas
+M00649,Serranía,Neblina,NEB-P07,9,204,193,0.9461,0.5596,R3_participacion_alta,2,0.6252,1,1,ALTA,relleno_urnas
+M01645,Selva Norte,Aguas Negras,AGU-P04,4,184,114,0.6196,0.1754,R5_cifras_redondas,2,0.6245,1,1,ALTA,cifras_fabricadas
+M01621,Selva Norte,Aguas Negras,AGU-P02,7,310,289,0.9323,0.5571,R3_participacion_alta,2,0.6243,1,1,ALTA,relleno_urnas
+M01399,Llanura Sur,Esteros,EST-P07,1,232,222,0.9569,0.6441,R3_participacion_alta,2,0.6228,1,1,ALTA,relleno_urnas
+M00618,Serranía,Neblina,NEB-P04,4,332,324,0.9759,0.5525,R3_participacion_alta,2,0.6222,1,1,ALTA,relleno_urnas
+M00663,Serranía,Neblina,NEB-P09,6,337,195,0.5786,0.4615,R5_cifras_redondas,2,0.6219,1,1,ALTA,transferencia_votos
+M01676,Selva Norte,Aguas Negras,AGU-P07,5,193,186,0.9637,0.4839,R3_participacion_alta,2,0.6202,1,1,ALTA,relleno_urnas
+M02196,Capital,Valdoria Centro,VAL-P14,9,253,175,0.6917,0.2857,R5_cifras_redondas,2,0.6202,1,1,ALTA,cifras_fabricadas
+M02378,Capital,Valdoria Norte,VAL-P10,9,217,209,0.9631,0.4641,R3_participacion_alta,2,0.619,1,1,ALTA,relleno_urnas
+M01355,Llanura Sur,Esteros,EST-P02,7,260,123,0.4731,0.4065,R5_cifras_redondas,2,0.6177,1,1,ALTA,cifras_fabricadas
+M02224,Capital,Valdoria Centro,VAL-P16,6,303,275,0.9076,0.5527,R3_participacion_alta,2,0.616,1,1,ALTA,relleno_urnas
+M03572,Ríos Unidos,Confluencia,CON-P05,3,259,243,0.9382,0.5967,R3_participacion_alta,2,0.6152,1,1,ALTA,relleno_urnas
+M03561,Ríos Unidos,Confluencia,CON-P04,4,302,151,0.5,0.3311,R5_cifras_redondas,2,0.6108,1,1,ALTA,cifras_fabricadas
+M01561,Selva Norte,Bejucal,BEJ-P01,6,214,114,0.5327,0.1754,R5_cifras_redondas,2,0.6105,1,1,ALTA,cifras_fabricadas
+M00892,Serranía,Pico Frío,PIC-P05,1,324,210,0.6481,0.1429,R5_cifras_redondas,2,0.609,1,1,ALTA,cifras_fabricadas
+M04003,Frontera,Paso Real,PAS-P05,6,300,214,0.7133,0.3271,R5_cifras_redondas,2,0.6036,1,1,ALTA,cifras_fabricadas
+M00388,Altamar,Marejada,MAR-P04,14,201,140,0.6965,0.3571,R5_cifras_redondas,2,0.6034,1,1,ALTA,cifras_fabricadas
+M01746,Selva Norte,Tucán,TUC-P07,3,189,120,0.6349,0.3333,R5_cifras_redondas,2,0.6014,1,1,ALTA,cifras_fabricadas
+M02132,Capital,Valdoria Centro,VAL-P10,18,195,106,0.5436,0.283,R5_cifras_redondas,2,0.5941,1,1,ALTA,cifras_fabricadas
+M00637,Serranía,Neblina,NEB-P06,9,285,277,0.9719,0.3971,R3_participacion_alta,2,0.5925,1,1,ALTA,relleno_urnas
+M00852,Serranía,Pico Frío,PIC-P01,6,284,184,0.6479,0.163,R5_cifras_redondas,2,0.591,1,1,ALTA,cifras_fabricadas
+M00620,Serranía,Neblina,NEB-P05,1,320,306,0.9562,0.4771,R3_participacion_alta,2,0.5906,1,1,ALTA,relleno_urnas
+M04288,Frontera,Garita,GAR-P06,5,321,299,0.9315,0.4615,R3_participacion_alta,2,0.5901,1,1,ALTA,relleno_urnas
+M01835,Selva Norte,Manglar Alto,MAN-P06,10,224,114,0.5089,0.2368,R5_cifras_redondas,2,0.5898,1,1,ALTA,normal
+M01401,Llanura Sur,Esteros,EST-P07,3,322,296,0.9193,0.5743,R3_participacion_alta,2,0.5819,1,1,ALTA,relleno_urnas
+M01366,Llanura Sur,Esteros,EST-P03,9,275,272,0.9891,0.5074,R3_participacion_alta,2,0.5812,1,1,ALTA,relleno_urnas
+M00805,Serranía,Altoplano,ALT-P05,8,276,187,0.6775,0.2139,R5_cifras_redondas,2,0.5811,1,1,ALTA,cifras_fabricadas
+M03832,Ríos Unidos,Puente Alto,PUE-P01,5,328,154,0.4695,0.3896,R5_cifras_redondas,2,0.5803,1,1,ALTA,cifras_fabricadas
+M01275,Llanura Sur,Horizonte,HOR-P02,10,190,125,0.6579,0.4,R5_cifras_redondas,2,0.5791,1,1,ALTA,cifras_fabricadas
+M01387,Llanura Sur,Esteros,EST-P05,8,187,117,0.6257,0.2564,R5_cifras_redondas,2,0.5783,1,1,ALTA,cifras_fabricadas
+M00622,Serranía,Neblina,NEB-P05,3,228,220,0.9649,0.4727,R3_participacion_alta,2,0.5775,1,1,ALTA,relleno_urnas
+M00641,Serranía,Neblina,NEB-P07,1,319,203,0.6364,0.197,R5_cifras_redondas,2,0.5769,1,1,ALTA,cifras_fabricadas
+M02674,Capital,Valdoria Oriente,VAL-P03,5,283,137,0.4841,0.365,R5_cifras_redondas,2,0.5759,1,1,ALTA,cifras_fabricadas
+M00597,Serranía,Neblina,NEB-P01,3,260,159,0.6115,0.2516,R5_cifras_redondas,2,0.5757,1,1,ALTA,cifras_fabricadas
+M00629,Serranía,Neblina,NEB-P06,1,340,179,0.5265,0.2235,R5_cifras_redondas,2,0.5757,1,1,ALTA,cifras_fabricadas
+M03749,Ríos Unidos,Remanso,REM-P01,4,226,130,0.5752,0.2308,R5_cifras_redondas,2,0.5739,1,1,ALTA,normal
+M00615,Serranía,Neblina,NEB-P04,1,290,186,0.6414,0.2688,R5_cifras_redondas,2,0.5715,1,1,ALTA,cifras_fabricadas
+M04289,Frontera,Garita,GAR-P06,6,300,163,0.5433,0.3681,R5_cifras_redondas,2,0.5711,1,1,ALTA,cifras_fabricadas
+M01675,Selva Norte,Aguas Negras,AGU-P07,4,306,174,0.5686,0.2874,R5_cifras_redondas,2,0.571,1,1,ALTA,cifras_fabricadas
+M01380,Llanura Sur,Esteros,EST-P05,1,310,213,0.6871,0.3286,R5_cifras_redondas,2,0.5704,1,1,ALTA,cifras_fabricadas
+M00599,Serranía,Neblina,NEB-P01,5,309,286,0.9256,0.4965,R3_participacion_alta,2,0.5696,1,1,ALTA,relleno_urnas
+M02026,Capital,Valdoria Centro,VAL-P04,15,205,136,0.6634,0.2941,R5_cifras_redondas,2,0.5687,1,1,ALTA,cifras_fabricadas
+M03424,Meseta,Rastrojo,RAS-P02,2,259,140,0.5405,0.2143,R5_cifras_redondas,2,0.568,1,1,ALTA,cifras_fabricadas
+M00560,Serranía,Monteoscuro,MON-P02,3,228,124,0.5439,0.3226,R5_cifras_redondas,2,0.5677,1,1,ALTA,cifras_fabricadas
+M00662,Serranía,Neblina,NEB-P09,5,338,316,0.9349,0.4525,R3_participacion_alta,2,0.566,1,1,ALTA,relleno_urnas
+M00982,Serranía,Valle Hondo,VAL-P07,2,328,214,0.6524,0.2336,R5_cifras_redondas,2,0.5654,1,1,ALTA,cifras_fabricadas
+M00643,Serranía,Neblina,NEB-P07,3,286,177,0.6189,0.226,R5_cifras_redondas,2,0.5649,1,1,ALTA,cifras_fabricadas
+M01097,Llanura Sur,Pastizal,PAS-P05,5,208,99,0.476,0.303,R5_cifras_redondas,2,0.564,1,1,ALTA,normal
+M00305,Altamar,Faro Alto,FAR-P01,11,284,157,0.5528,0.3822,R5_cifras_redondas,2,0.5636,1,1,ALTA,cifras_fabricadas
+M01360,Llanura Sur,Esteros,EST-P03,3,305,189,0.6197,0.3704,R5_cifras_redondas,2,0.5626,1,1,ALTA,cifras_fabricadas
+M04267,Frontera,Garita,GAR-P04,3,320,169,0.5281,0.355,R5_cifras_redondas,2,0.5608,1,1,ALTA,cifras_fabricadas
+M00159,Altamar,Salinas Viejas,SAL-P03,13,303,199,0.6568,0.3518,R5_cifras_redondas,2,0.5607,1,1,ALTA,cifras_fabricadas
+M01582,Selva Norte,Bejucal,BEJ-P03,9,284,149,0.5246,0.2685,R5_cifras_redondas,2,0.5574,1,1,ALTA,normal
+M04087,Frontera,Aduana,ADU-P06,7,184,88,0.4783,0.3523,R5_cifras_redondas,2,0.5561,1,1,ALTA,normal
+M02919,Capital,Valdoria Occidente,VAL-P05,10,298,205,0.6879,0.2927,R5_cifras_redondas,2,0.5506,1,1,ALTA,normal
+M01365,Llanura Sur,Esteros,EST-P03,8,337,307,0.911,0.57,R3_participacion_alta,2,0.5503,1,1,ALTA,relleno_urnas
+M03012,Capital,Valdoria Occidente,VAL-P12,14,326,225,0.6902,0.3156,R5_cifras_redondas,2,0.5372,1,0,MEDIA,normal
+M00129,Altamar,Salinas Viejas,SAL-P01,6,300,187,0.6233,0.3743,R5_cifras_redondas,2,0.5347,1,0,MEDIA,normal
+M01665,Selva Norte,Aguas Negras,AGU-P06,4,193,109,0.5648,0.2844,R5_cifras_redondas,2,0.5236,1,0,MEDIA,normal
+M00384,Altamar,Marejada,MAR-P04,10,205,138,0.6732,0.3333,R5_cifras_redondas,2,0.521,1,0,MEDIA,normal
+M01869,Selva Norte,Orquídea,ORQ-P01,4,232,148,0.6379,0.2703,R5_cifras_redondas,2,0.5125,1,0,MEDIA,normal
+M03955,Ríos Unidos,Isla Verde,ISL-P04,5,182,117,0.6429,0.4274,R5_cifras_redondas,2,0.5124,1,0,MEDIA,normal
+M03373,Meseta,Viento Seco,VIE-P05,6,267,173,0.6479,0.1734,R5_cifras_redondas,2,0.5093,1,0,MEDIA,normal
+M00310,Altamar,Faro Alto,FAR-P02,2,306,165,0.5392,0.303,R5_cifras_redondas,2,0.5084,1,0,MEDIA,normal
+M00448,Serranía,Cumbre Azul,CUM-P04,2,238,184,0.7731,0.0272,R4_concentracion_extrema,1,0.4513,1,0,MEDIA,normal
+M03281,Meseta,Las Eras,LAS-P05,6,247,186,0.753,0.5538,,0,0.6699,0,1,MEDIA,transferencia_votos
+M00350,Altamar,Marejada,MAR-P01,7,197,102,0.5178,0.1961,,0,0.6577,0,1,MEDIA,normal
+M01496,Selva Norte,Ceibal,CEI-P01,6,207,122,0.5894,0.0738,,0,0.6543,0,1,MEDIA,normal
+M03816,Ríos Unidos,Remanso,REM-P07,5,183,69,0.377,0.5362,,0,0.6501,0,1,MEDIA,transferencia_votos
+M01482,Llanura Sur,Palmar,PAL-P08,4,268,126,0.4701,0.5794,,0,0.6277,0,1,MEDIA,transferencia_votos
+M03177,Meseta,Molinos,MOL-P01,3,343,233,0.6793,0.5622,,0,0.6265,0,1,MEDIA,transferencia_votos
+M00832,Serranía,Altoplano,ALT-P07,11,224,133,0.5938,0.5489,,0,0.6264,0,1,MEDIA,transferencia_votos
+M02345,Capital,Valdoria Norte,VAL-P08,7,329,208,0.6322,0.625,,0,0.6226,0,1,MEDIA,transferencia_votos
+M00602,Serranía,Neblina,NEB-P02,3,323,190,0.5882,0.6316,,0,0.6204,0,1,MEDIA,transferencia_votos
+M03212,Meseta,Molinos,MOL-P05,2,231,150,0.6494,0.3067,,0,0.6171,0,1,MEDIA,normal
+M00841,Serranía,Altoplano,ALT-P08,7,243,109,0.4486,0.0917,,0,0.6133,0,1,MEDIA,normal
+M00709,Serranía,Riscos,RIS-P06,3,236,118,0.5,0.1695,,0,0.612,0,1,MEDIA,normal
+M01798,Selva Norte,Manglar Alto,MAN-P03,8,247,83,0.336,0.241,,0,0.6112,0,1,MEDIA,normal
+M02581,Capital,Valdoria Sur,VAL-P10,12,212,127,0.5991,0.1417,,0,0.6071,0,1,MEDIA,normal
+M03937,Ríos Unidos,Isla Verde,ISL-P02,8,211,112,0.5308,0.2768,,0,0.6069,0,1,MEDIA,normal
+M01520,Selva Norte,Ceibal,CEI-P04,4,334,228,0.6826,0.0351,,0,0.6046,0,1,MEDIA,normal
+M03147,Meseta,Trigal,TRI-P06,6,259,142,0.5483,0.4225,,0,0.6039,0,1,MEDIA,transferencia_votos
+M02024,Capital,Valdoria Centro,VAL-P04,13,269,191,0.71,0.6283,,0,0.6037,0,1,MEDIA,transferencia_votos
+M01519,Selva Norte,Ceibal,CEI-P04,3,233,146,0.6266,0.0753,,0,0.6024,0,1,MEDIA,normal
+M00347,Altamar,Marejada,MAR-P01,4,293,189,0.6451,0.291,,0,0.5997,0,1,MEDIA,normal
+M01571,Selva Norte,Bejucal,BEJ-P02,5,188,97,0.516,0.1649,,0,0.5975,0,1,MEDIA,normal
+M01454,Llanura Sur,Palmar,PAL-P05,2,282,123,0.4362,0.5854,,0,0.5947,0,1,MEDIA,transferencia_votos
+M01495,Selva Norte,Ceibal,CEI-P01,5,193,133,0.6891,0.1203,,0,0.5941,0,1,MEDIA,normal
+M02032,Capital,Valdoria Centro,VAL-P05,3,232,141,0.6078,0.5603,,0,0.5903,0,1,MEDIA,transferencia_votos
+M00451,Serranía,Cumbre Azul,CUM-P04,5,190,166,0.8737,0.0663,,0,0.5901,0,1,MEDIA,normal
+M03517,Meseta,Paramillo,PAR-P03,12,248,89,0.3589,0.1798,,0,0.589,0,1,MEDIA,normal
+M04000,Frontera,Paso Real,PAS-P05,3,299,152,0.5084,0.3289,,0,0.589,0,1,MEDIA,normal
+M00712,Serranía,Riscos,RIS-P06,6,259,105,0.4054,0.2667,,0,0.5861,0,1,MEDIA,normal
+M03405,Meseta,Viento Seco,VIE-P08,6,218,156,0.7156,0.2628,,0,0.5859,0,1,MEDIA,normal
+M01237,Llanura Sur,Garzal,GAR-P06,12,232,81,0.3491,0.358,,0,0.5844,0,1,MEDIA,normal
+M01513,Selva Norte,Ceibal,CEI-P03,2,224,182,0.8125,0.1264,,0,0.5818,0,1,MEDIA,normal
+M00163,Altamar,Salinas Viejas,SAL-P04,4,238,191,0.8025,0.3665,,0,0.5804,0,1,MEDIA,normal
+M02723,Capital,Valdoria Oriente,VAL-P06,8,190,114,0.6,0.5614,,0,0.5795,0,1,MEDIA,transferencia_votos
+M02319,Capital,Valdoria Norte,VAL-P06,13,338,266,0.787,0.3008,,0,0.5791,0,1,MEDIA,normal
+M00359,Altamar,Marejada,MAR-P02,8,191,92,0.4817,0.413,,0,0.5787,0,1,MEDIA,normal
+M03285,Meseta,Las Eras,LAS-P05,10,219,157,0.7169,0.4395,,0,0.5779,0,1,MEDIA,transferencia_votos
+M01996,Capital,Valdoria Centro,VAL-P03,4,264,111,0.4205,0.3604,,0,0.5769,0,1,MEDIA,normal
+M01027,Llanura Sur,Sabanilla,SAB-P03,3,304,135,0.4441,0.3333,,0,0.576,0,1,MEDIA,normal
+M00685,Serranía,Riscos,RIS-P03,3,194,84,0.433,0.4286,,0,0.5759,0,1,MEDIA,normal
+M01142,Llanura Sur,Río Lento,RÍO-P03,7,274,182,0.6642,0.6484,,0,0.5753,0,1,MEDIA,transferencia_votos
+M02587,Capital,Valdoria Sur,VAL-P10,18,184,90,0.4891,0.1889,,0,0.5743,0,1,MEDIA,normal
+M02281,Capital,Valdoria Norte,VAL-P04,2,313,141,0.4505,0.1773,,0,0.5737,0,1,MEDIA,normal
+M01497,Selva Norte,Ceibal,CEI-P01,7,224,173,0.7723,0.0809,,0,0.5721,0,1,MEDIA,normal
+M03592,Ríos Unidos,Confluencia,CON-P07,3,205,61,0.2976,0.4098,,0,0.5707,0,1,MEDIA,normal
+M03911,Ríos Unidos,Ribera,RIB-P04,6,217,158,0.7281,0.3608,,0,0.5696,0,1,MEDIA,normal
+M02134,Capital,Valdoria Centro,VAL-P11,2,244,139,0.5697,0.2878,,0,0.5691,0,1,MEDIA,normal
+M03859,Ríos Unidos,Puente Alto,PUE-P04,7,306,110,0.3595,0.2636,,0,0.5691,0,1,MEDIA,normal
+M00439,Serranía,Cumbre Azul,CUM-P03,3,206,122,0.5922,0.0574,,0,0.5673,0,1,MEDIA,normal
+M02570,Capital,Valdoria Sur,VAL-P10,1,186,122,0.6559,0.3934,,0,0.5668,0,1,MEDIA,transferencia_votos
+M02160,Capital,Valdoria Centro,VAL-P12,7,252,186,0.7381,0.3226,,0,0.5666,0,1,MEDIA,normal
+M00078,Altamar,Puerto Brisa,PUE-P09,1,323,204,0.6316,0.4902,,0,0.5651,0,1,MEDIA,transferencia_votos
+M01575,Selva Norte,Bejucal,BEJ-P03,2,226,98,0.4336,0.3061,,0,0.5648,0,1,MEDIA,normal
+M02857,Capital,Valdoria Occidente,VAL-P01,6,335,257,0.7672,0.5253,,0,0.563,0,1,MEDIA,transferencia_votos
+M00158,Altamar,Salinas Viejas,SAL-P03,12,197,120,0.6091,0.3333,,0,0.5624,0,1,MEDIA,normal
+M01480,Llanura Sur,Palmar,PAL-P08,2,192,95,0.4948,0.3474,,0,0.5615,0,1,MEDIA,normal
+M00516,Serranía,Piedra Larga,PIE-P04,8,322,132,0.4099,0.2045,,0,0.56,0,1,MEDIA,normal
+M00465,Serranía,Cumbre Azul,CUM-P05,8,185,147,0.7946,0.1497,,0,0.5588,0,1,MEDIA,normal
+M00077,Altamar,Puerto Brisa,PUE-P08,8,329,163,0.4954,0.3374,,0,0.5579,0,1,MEDIA,normal
+M03210,Meseta,Molinos,MOL-P04,7,181,124,0.6851,0.2742,,0,0.5559,0,1,MEDIA,normal
+M02572,Capital,Valdoria Sur,VAL-P10,3,194,105,0.5412,0.1714,,0,0.5559,0,1,MEDIA,normal
+M04170,Frontera,Mojón,MOJ-P01,6,313,194,0.6198,0.2526,,0,0.5538,0,1,MEDIA,normal
+M00963,Serranía,Valle Hondo,VAL-P05,2,184,65,0.3533,0.1846,,0,0.5537,0,1,MEDIA,normal
+M00226,Altamar,Arrecife,ARR-P04,9,321,111,0.3458,0.3423,,0,0.5537,0,1,MEDIA,normal
+M00557,Serranía,Monteoscuro,MON-P01,6,203,71,0.3498,0.169,,0,0.5536,0,1,MEDIA,normal
+M01859,Selva Norte,Manglar Alto,MAN-P09,1,248,110,0.4435,0.3636,,0,0.5531,0,1,MEDIA,normal
+M00669,Serranía,Riscos,RIS-P01,3,311,193,0.6206,0.2746,,0,0.5526,0,1,MEDIA,normal
+M04316,Frontera,Garita,GAR-P09,3,331,202,0.6103,0.5495,,0,0.5519,0,1,MEDIA,transferencia_votos
+M00524,Serranía,Piedra Larga,PIE-P05,3,290,219,0.7552,0.2648,,0,0.5505,0,1,MEDIA,normal
+M01477,Llanura Sur,Palmar,PAL-P07,9,214,75,0.3505,0.3467,,0,0.5497,0,1,MEDIA,normal
+M02190,Capital,Valdoria Centro,VAL-P14,3,307,199,0.6482,0.3518,,0,0.5495,0,1,MEDIA,normal
+M01758,Selva Norte,Tucán,TUC-P08,4,217,95,0.4378,0.3263,,0,0.5495,0,1,MEDIA,normal
+M01670,Selva Norte,Aguas Negras,AGU-P06,9,183,107,0.5847,0.5514,,0,0.5493,0,1,MEDIA,transferencia_votos
+M04132,Frontera,Linderos,LIN-P06,5,329,205,0.6231,0.2878,,0,0.549,0,1,MEDIA,normal
+M02445,Capital,Valdoria Sur,VAL-P01,19,336,202,0.6012,0.4406,,0,0.5488,0,1,MEDIA,transferencia_votos
+M03744,Ríos Unidos,Barca Vieja,BAR-P09,11,291,173,0.5945,0.1908,,0,0.5487,0,1,MEDIA,normal
+M00763,Serranía,Altoplano,ALT-P02,4,185,73,0.3946,0.2877,,0,0.5487,0,1,MEDIA,normal

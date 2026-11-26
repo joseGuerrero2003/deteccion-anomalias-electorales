@@ -1,0 +1,30 @@
+========================================================================
+ DETECCIÓN DE ANOMALÍAS ELECTORALES — DATOS 100% SIMULADOS
+========================================================================
+ Mesas: 4,321 | Municipios: 52 | Anomalías inyectadas: 230 (5.3%)
+------------------------------------------------------------------------
+ Técnica                        Alertas  Precisión   Recall      F1    FPR
+ Técnica 1: Reglas                  186      91.9%    74.4%    0.82   0.4%
+ Técnica 2: Isolation Forest        216      71.3%    67.0%    0.69   1.5%
+ Combinado (Reglas OR IF)           262      72.9%    83.0%    0.78   1.7%
+------------------------------------------------------------------------
+ Recall por tipo de anomalía:
+   Tipo                              Reglas            IF     Combinado
+   Sobrevotación                       100%          100%          100%
+   Relleno de urnas                    100%          100%          100%
+   Acta inconsistente                  100%            8%          100%
+   Transferencia de votos                2%           35%           35%
+   Cifras fabricadas                   100%          100%          100%
+------------------------------------------------------------------------
+ Isolation Forest  ROC-AUC=0.876  AP=0.699
+ Prioridad ALTA: 177 mesas (precisión 96.6%) | MEDIA: 85
+ Bastiones legítimos (123 mesas): FP reglas=1, FP IF=9
+ Municipios con tasa de alertas significativamente alta (binomial + Bonferroni):
+   - Neblina (Serranía): 25/72 mesas (35%), p=3.4e-13
+   - Aguas Negras (Selva Norte): 23/71 mesas (32%), p=1.5e-11
+   - Esteros (Llanura Sur): 20/68 mesas (29%), p=2.2e-09
+   - Garita (Frontera): 14/78 mesas (18%), p=2.3e-04
+------------------------------------------------------------------------
+ Salidas: alertas_mesas.csv, ranking_municipios.csv, metricas.json
+ Figuras: 5 en outputs/figures/
+========================================================================
